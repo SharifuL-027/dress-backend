@@ -63,6 +63,13 @@ const siteSettingSchema = new mongoose.Schema(
       type: String,
       default: "",
     },
+
+    // ৪. Tracking & Analytics (Google Tag Manager & Server-Side CAPI)
+    gtmId: {
+      type: String,
+      trim: true,
+      default: "",
+    },
   },
   { timestamps: true }
 );
