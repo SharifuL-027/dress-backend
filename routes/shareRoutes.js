@@ -2,7 +2,7 @@ import express from "express";
 import Product from "../models/Product.js";
 
 const router = express.Router();
-const FRONTEND_URL = process.env.FRONTEND_URL || "https://dresstown.com";
+const FRONTEND_URL = process.env.CLIENT_URL || process.env.FRONTEND_URL || "https://dresstownbd.com";
 
 router.get("/product/:id", async (req, res) => {
   try {
